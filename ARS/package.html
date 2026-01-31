@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In-Flight Services Booking</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            padding: 15px 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .navbar .logo {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .navbar .nav-links {
+            display: flex;
+            gap: 10px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            padding: 8px 15px;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+        }
+        .nav-links a:hover {
+            background-color: #0056b3;
+        }
+        .container {
+            max-width: 400px;
+            background: white;
+            padding: 20px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+        }
+        label {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+        button {
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #confirmationMessage {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">SAIRAJ AIRWAYS</div>
+        <div class="nav-links">
+            <a href="#">Login</a>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Prime Facilities</a>
+        </div>
+    </div>
+    <div class="container">
+        <h1>Pre-Book In-Flight Services</h1>
+        <form id="serviceForm">
+            <label>
+                <input type="checkbox" name="wifi"> WiFi Access
+            </label>
+            <label>
+                <input type="checkbox" name="meal"> Pre-Ordered Meal
+            </label>
+            <label>
+                <input type="checkbox" name="entertainment"> Premium Entertainment Package
+            </label>
+            <button type="submit">Confirm Booking</button>
+        </form>
+        <div id="confirmationMessage"></div>
+    </div>
+    <script>
+        document.getElementById("serviceForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            let services = [];
+            document.querySelectorAll('input[type="checkbox"]:checked').forEach(checkbox => {
+                services.push(checkbox.nextSibling.textContent.trim());
+            });
+            if (services.length) {
+                let message = "You have successfully booked: " + services.join(", ");
+                document.getElementById("confirmationMessage").innerText = message;
+                alert(message); // Popup notification
+            } else {
+                document.getElementById("confirmationMessage").innerText = "No services selected.";
+                alert("No services selected."); // Popup notification
+            }
+        });
+    </script>
+</body>
+</html>

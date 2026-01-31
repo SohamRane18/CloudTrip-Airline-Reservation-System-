@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Assistance Reservation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen p-4">
+
+    <div class="bg-white shadow-lg rounded-lg p-6 max-w-lg w-full">
+        <h2 class="text-2xl font-bold text-gray-800 mb-4 text-center">✈️ Special Assistance Reservation</h2>
+
+        <form class="space-y-4">
+            <!-- Passenger Name -->
+            <div>
+                <label class="block font-medium text-gray-700">Full Name</label>
+                <input type="text" placeholder="Enter your full name" required
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label class="block font-medium text-gray-700">Email Address</label>
+                <input type="email" placeholder="Enter your email" required
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <!-- Contact Number -->
+            <div>
+                <label class="block font-medium text-gray-700">Contact Number</label>
+                <input type="tel" placeholder="Enter your contact number" required
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <!-- Select Disability Type -->
+            <div>
+                <label class="block font-medium text-gray-700">Type of Disability</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Select --</option>
+                    <option value="visual">Visual Impairment</option>
+                    <option value="hearing">Hearing Impairment</option>
+                    <option value="mobility">Mobility Impairment</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <!-- Wheelchair Assistance -->
+            <div>
+                <label class="block font-medium text-gray-700">Wheelchair Assistance</label>
+                <div class="flex flex-wrap gap-3">
+                    <label class="flex items-center space-x-2">
+                        <input type="checkbox" class="form-checkbox text-blue-500" value="departure">
+                        <span>Departure</span>
+                    </label>
+                    <label class="flex items-center space-x-2">
+                        <input type="checkbox" class="form-checkbox text-blue-500" value="arrival">
+                        <span>Arrival</span>
+                    </label>
+                    <label class="flex items-center space-x-2">
+                        <input type="checkbox" class="form-checkbox text-blue-500" value="layover">
+                        <span>Layover</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Priority Boarding -->
+            <div>
+                <label class="block font-medium text-gray-700">Priority Boarding</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Select --</option>
+                    <option value="yes">Yes, I need early boarding</option>
+                    <option value="no">No, I'll board normally</option>
+                </select>
+            </div>
+
+            <!-- Seat Selection with Accessibility Filters -->
+            <div>
+                <label class="block font-medium text-gray-700">Preferred Seat Location</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Select Seat Preference --</option>
+                    <option value="extra_legroom">Extra Legroom</option>
+                    <option value="near_lavatory">Near Lavatory</option>
+                    <option value="movable_armrest">Seat with Movable Armrest</option>
+                </select>
+            </div>
+
+            <!-- Service Animal Declaration -->
+            <div>
+                <label class="block font-medium text-gray-700">Traveling with a Service Animal?</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Select --</option>
+                    <option value="yes">Yes, I have a service animal</option>
+                    <option value="no">No</option>
+                </select>
+            </div>
+
+            <!-- Special Dietary Needs -->
+            <div>
+                <label class="block font-medium text-gray-700">Special Dietary Needs</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Select Meal Preference --</option>
+                    <option value="allergy_friendly">Allergy-Friendly</option>
+                    <option value="diabetic">Diabetic Meal</option>
+                    <option value="low_sodium">Low Sodium</option>
+                    <option value="vegetarian">Vegetarian</option>
+                </select>
+            </div>
+
+            <!-- Sign Language Assistance -->
+            <div>
+                <label class="block font-medium text-gray-700">Sign Language Assistance Required?</label>
+                <select class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Select --</option>
+                    <option value="checkin">At Check-in</option>
+                    <option value="inflight">In-Flight</option>
+                    <option value="both">Both Check-in & In-Flight</option>
+                    <option value="no">No Assistance Needed</option>
+                </select>
+            </div>
+
+            <!-- Emergency Contact -->
+            <div>
+                <label class="block font-medium text-gray-700">Emergency Contact Name</label>
+                <input type="text" placeholder="Enter emergency contact name" required
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <div>
+                <label class="block font-medium text-gray-700">Emergency Contact Number</label>
+                <input type="tel" placeholder="Enter emergency contact number" required
+                    class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-800 transition">
+                Submit Request
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>

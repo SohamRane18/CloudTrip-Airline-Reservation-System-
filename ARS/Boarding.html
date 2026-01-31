@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boarding Pass</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .boarding-pass {
+            width: 600px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ff6600;
+        }
+        .info {
+            border-top: 2px solid #ff6600;
+            padding-top: 10px;
+            margin-top: 10px;
+            text-align: left;
+        }
+        .info div {
+            margin: 5px 0;
+        }
+        .qr-code {
+            margin-top: 15px;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .btn {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .cancel {
+            background-color: #d9534f;
+            color: white;
+        }
+        .cancel:hover {
+            background-color: #c9302c;
+        }
+        .upgrade {
+            background-color: #5cb85c;
+            color: white;
+        }
+        .upgrade:hover {
+            background-color: #4cae4c;
+        }
+        .footer {
+            font-size: 12px;
+            margin-top: 15px;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="boarding-pass">
+        <div class="header">
+            <div class="logo">Sairaj Air</div>
+            <div>Web Boarding Pass</div>
+        </div>
+        <div class="info">
+            <div><strong>Passenger:</strong> SITARAMAN/PRANAV</div>
+            <div><strong>From:</strong> North Goa</div>
+            <div><strong>To:</strong> Hyderabad</div>
+            <div><strong>Flight:</strong> QP 1417</div>
+            <div><strong>Seat:</strong> 11D</div>
+            <div><strong>Boarding Time:</strong> 1450 Hrs</div>
+            <div><strong>Departure:</strong> 1550 Hrs</div>
+        </div>
+        <div class="qr-code">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=boardingpass" alt="QR Code">
+        </div>
+        <div class="buttons">
+            <button class="btn cancel">Cancel</button>
+            <button class="btn upgrade">Upgrade</button>
+        </div>
+        <div class="happy-journey">✈️ Have a Happy Journey! ✈️</div>
+        <div class="footer">
+            Please arrive 60 minutes before departure. Boarding gate closes 25 minutes prior to departure.
+        </div>
+    </div>
+</body>
+</html>

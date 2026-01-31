@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fare Prediction</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            padding: 15px 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .navbar .brand {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .navbar .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            background: #007bff;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .nav-links a:hover {
+            background: #0056b3;
+        }
+        .container {
+            max-width: 500px;
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+        .search-box input, .search-box select {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .search-box button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .search-box button:hover {
+            background-color: #0056b3;
+        }
+        .prediction-box {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e9ecef;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="brand">SAIRAJ AIRWAYS</div>
+        <div class="nav-links">
+            <a href="#">Login</a>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Prime Facilities</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>AI-Powered Fare Prediction</h1>
+        <div class="search-box">
+            <select id="departure">
+                <option value="">Select Departure City</option>
+                <option value="New York">New York</option>
+                <option value="Los Angeles">Los Angeles</option>
+                <option value="Chicago">Chicago</option>
+                <option value="London">London</option>
+            </select>
+            <select id="destination">
+                <option value="">Select Destination City</option>
+                <option value="Paris">Paris</option>
+                <option value="Tokyo">Tokyo</option>
+                <option value="Dubai">Dubai</option>
+                <option value="Sydney">Sydney</option>
+            </select>
+            <button onclick="predictFare()">Check Fare Prediction</button>
+        </div>
+        <div id="prediction-result" class="prediction-box">
+            <h2>Fare Trend</h2>
+            <p id="fare-trend">Select cities to view predictions.</p>
+            <h3>Best Time to Book: <span id="best-time">-</span></h3>
+            <button onclick="showReason()">Check Reason</button>
+            <p id="reason-text" class="reason-box"></p>
+        </div>
+    </div>
+</body>
+</html>

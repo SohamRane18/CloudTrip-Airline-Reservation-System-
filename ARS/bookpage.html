@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Flight Tickets Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            width: 50%;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .tabs {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid #ff5722;
+            padding-bottom: 10px;
+        }
+        .tab {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            color: #ff5722;
+        }
+        .active {
+            border-bottom: 3px solid #ff5722;
+        }
+        .form-group {
+            margin: 20px 0;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        select, input {
+            width: calc(100% - 20px);
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .search-btn {
+            width: 100%;
+            background: #ff5722;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: background 0.3s;
+        }
+        .search-btn:hover {
+            background: #e64a19;
+        }
+    </style>
+    <script>
+        function toggleReturnDate() {
+            var tripType = document.getElementById("tripType").value;
+            var returnDate = document.getElementById("returnDate");
+            if (tripType === "Round Trip") {
+                returnDate.style.display = "block";
+            } else {
+                returnDate.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h2 style="text-align: center;">🌐 AirWay Booking</h2>
+        <div class="tabs">
+            <div class="tab active">Book a Flight</div>
+            <div class="tab">Check-in</div>
+        </div>
+        <form>
+            <div class="form-group">
+                <label>Trip Type</label>
+                <select id="tripType" onchange="toggleReturnDate()">
+                    <option>One Way</option>
+                    <option>Round Trip</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>From</label>
+                <select>
+                    <option>Select departure city</option>
+                    <option>New York</option>
+                    <option>Los Angeles</option>
+                    <option>Chicago</option>
+                    <option>Houston</option>
+                    <option>Miami</option>
+                    <option>Dallas</option>
+                    <option>San Francisco</option>
+                    <option>Seattle</option>
+                    <option>Boston</option>
+                    <option>Atlanta</option>
+                    <option>London</option>
+                    <option>Paris</option>
+                    <option>Tokyo</option>
+                    <option>Dubai</option>
+                    <option>Singapore</option>
+                    <option>Toronto</option>
+                    <option>Sydney</option>
+                    <option>Berlin</option>
+                    <option>Madrid</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>To</label>
+                <select>
+                    <option>Select destination city</option>
+                    <option>New York</option>
+                    <option>Los Angeles</option>
+                    <option>Chicago</option>
+                    <option>Houston</option>
+                    <option>Miami</option>
+                    <option>Dallas</option>
+                    <option>San Francisco</option>
+                    <option>Seattle</option>
+                    <option>Boston</option>
+                    <option>Atlanta</option>
+                    <option>London</option>
+                    <option>Paris</option>
+                    <option>Tokyo</option>
+                    <option>Dubai</option>
+                    <option>Singapore</option>
+                    <option>Toronto</option>
+                    <option>Sydney</option>
+                    <option>Berlin</option>
+                    <option>Madrid</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Travel Date</label>
+                <input type="date">
+            </div>
+            <div class="form-group" id="returnDate" style="display: none;">
+                <label>Return Date</label>
+                <input type="date">
+            </div>
+            <div class="form-group">
+                <label>Passengers</label>
+                <select>
+                    <option>1 Adult</option>
+                    <option>2 Adults</option>
+                    <option>3 Adults</option>
+                    <option>4 Adults</option>
+                </select>
+            </div>
+            <button class="search-btn">Search Flights</button>
+        </form>
+    </div>
+</body>
+</html>
